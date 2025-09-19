@@ -106,6 +106,7 @@ def build_leaderboard(df: pd.DataFrame):
     return lb
 
 app = Dash(__name__)
+server = app.server
 app.layout = html.Div(
     [
         html.Div(
@@ -156,6 +157,3 @@ def refresh(_):
 
 if __name__ == "__main__":
     app.run(debug=True)
-
-app = Dash(__name__)
-server = app.server
